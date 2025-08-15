@@ -1,0 +1,5 @@
+{
+  "name": "Visual Prompt Builder",
+  "description": "A web tool where users build image prompts visually by selecting styles and elements. An AI then assembles and refines them into detailed prompts, generating A/B test previews for comparison.",
+  "requestFramePermissions": []
+}
